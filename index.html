@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joebest Game Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Joebest Game Site</h1>
+    <p class="desc">Click the moving target as many times as you can in 30 seconds.</p>
+
+    <div class="hud">
+      <div>Score: <span id="score">0</span></div>
+      <div>Time: <span id="time">30</span>s</div>
+      <div>High: <span id="high">0</span></div>
+    </div>
+
+    <div class="board" id="board">
+      <button id="startBtn">Start Game</button>
+      <div id="target" class="target" aria-label="target" title="Click me"></div>
+    </div>
+
+    <footer class="footer">Made with ❤️ — Joebest</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
