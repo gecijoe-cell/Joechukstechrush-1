@@ -1,0 +1,166 @@
+:root {
+  --bg: #eef2ff;
+  --surface: #ffffff;
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --text: #111827;
+  --muted: #475569;
+  --border: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #eef2ff 0%, #f8fafc 100%);
+  color: var(--text);
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 2.5vw, 2.75rem);
+}
+
+header p {
+  margin: 0 0 24px;
+  color: var(--muted);
+  max-width: 720px;
+}
+
+section {
+  margin-bottom: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+}
+
+.form-section h2,
+.table-section h2 {
+  margin-top: 0;
+}
+
+.field-row {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.field-row label {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.field-row input,
+.field-row select,
+.field-row textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fbfbff;
+  color: var(--text);
+  font-size: 0.98rem;
+}
+
+.field-row.full-width {
+  grid-column: span 2;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button,
+button.secondary {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+}
+
+button.secondary {
+  background: #f8fafc;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+thead {
+  background: #f8fafc;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+td {
+  color: var(--muted);
+}
+
+tr:nth-child(even) td {
+  background: #fbfbff;
+}
+
+.status-present {
+  color: #166534;
+  font-weight: 700;
+}
+
+.status-absent {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+@media (min-width: 720px) {
+  .field-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .container {
+    padding: 20px 14px;
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+}

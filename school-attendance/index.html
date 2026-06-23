@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Record & Attendance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>School Record & Attendance</h1>
+      <p>Manage student records, attendance, and remarks in a simple browser app.</p>
+    </header>
+
+    <section class="form-section">
+      <h2>Add / Update Student</h2>
+      <form id="studentForm">
+        <div class="field-row">
+          <label for="studentName">Student Name</label>
+          <input id="studentName" name="studentName" type="text" required />
+        </div>
+        <div class="field-row">
+          <label for="studentClass">Class</label>
+          <input id="studentClass" name="studentClass" type="text" placeholder="e.g. 10A" required />
+        </div>
+        <div class="field-row">
+          <label for="studentRoll">Roll Number</label>
+          <input id="studentRoll" name="studentRoll" type="text" placeholder="e.g. 12" required />
+        </div>
+        <div class="field-row">
+          <label for="attendanceStatus">Attendance</label>
+          <select id="attendanceStatus" name="attendanceStatus">
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+          </select>
+        </div>
+        <div class="field-row full-width">
+          <label for="studentRemarks">Remarks</label>
+          <textarea id="studentRemarks" name="studentRemarks" rows="3" placeholder="Optional notes"></textarea>
+        </div>
+        <div class="actions">
+          <button type="submit">Save Record</button>
+          <button type="button" id="clearBtn" class="secondary">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <div class="table-header">
+        <h2>Student Records</h2>
+        <button id="resetBtn" class="secondary">Reset All</button>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Class</th>
+              <th>Roll</th>
+              <th>Attendance</th>
+              <th>Remarks</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="recordList">
+            <tr><td colspan="6">No records yet. Add a student to begin.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
